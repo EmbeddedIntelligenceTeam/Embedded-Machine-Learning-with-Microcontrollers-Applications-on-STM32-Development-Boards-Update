@@ -1,0 +1,3 @@
+../Core/Src/lib_resize.c:18:13:RGB565_to_RGB888	1
+../Core/Src/lib_resize.c:36:6:LIB_RESIZE_Bilinear565to888	5
+../Core/Src/lib_resize.c:112:6:LIB_RESIZE_Bilinear888	6

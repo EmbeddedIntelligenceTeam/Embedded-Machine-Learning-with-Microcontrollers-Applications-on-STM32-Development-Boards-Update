@@ -1,0 +1,5 @@
+C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/experimental/microfrontend/lib/bits.h:32:19:CountLeadingZeros32	16	static
+C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/experimental/microfrontend/lib/bits.h:51:19:MostSignificantBit32	16	static
+../tensorflow/lite/experimental/microfrontend/lib/frontend_util.c:22:6:FrontendFillConfigWithDefaults	16	static
+../tensorflow/lite/experimental/microfrontend/lib/frontend_util.c:30:5:FrontendPopulateState	48	static
+../tensorflow/lite/experimental/microfrontend/lib/frontend_util.c:79:6:FrontendFreeStateContents	16	static

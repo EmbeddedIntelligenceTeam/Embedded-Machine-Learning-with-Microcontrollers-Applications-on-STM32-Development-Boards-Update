@@ -1,0 +1,20 @@
+tensorflow/lite/kernels/internal/tensor_ctypes.o: \
+ ../tensorflow/lite/kernels/internal/tensor_ctypes.cc \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/tensor_ctypes.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/core/c/common.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/core/c/c_api_types.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/core/macros.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/types.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/compatibility.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/op_macros.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/micro/micro_log.h \
+ C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/runtime_shape.h
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/tensor_ctypes.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/core/c/common.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/core/c/c_api_types.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/core/macros.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/types.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/compatibility.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/op_macros.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/micro/micro_log.h:
+C:/Users/fusuy/Desktop/Embedded\ ML\ Projects/Chapter13/Application2-HDR/F746NG_CH13_EOC2_HandwrittenDigitRecognition/tensorflow/lite/kernels/internal/runtime_shape.h:

@@ -1,0 +1,7 @@
+../Core/Src/lib_hts221.c:21:8:LIB_HTS221_Init	1
+../Core/Src/lib_hts221.c:42:8:LIB_HTS221_GetTemperature	2
+../Core/Src/lib_hts221.c:59:8:LIB_HTS221_GetHumidity	2
+../Core/Src/lib_hts221.c:79:16:__HTS221_ReadReg	1
+../Core/Src/lib_hts221.c:92:16:__HTS221_WriteReg	1
+../Core/Src/lib_hts221.c:101:16:__HTS221_Init	1
+../Core/Src/lib_hts221.c:110:16:__HTS221_GetTick	1

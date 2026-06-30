@@ -1,0 +1,3 @@
+../Core/Src/lib_rng.c:22:6:LIB_RNG_Init	8	static
+../Core/Src/lib_rng.c:32:10:LIB_RNG_GetRandomNumber	8	static
+../Core/Src/lib_rng.c:41:13:LIB_RNG_MspInit	16	static

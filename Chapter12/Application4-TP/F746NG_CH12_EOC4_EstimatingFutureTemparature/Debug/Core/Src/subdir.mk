@@ -1,0 +1,66 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+# Toolchain: GNU Tools for STM32 (13.3.rel1)
+################################################################################
+
+# Add inputs and outputs from these tool invocations to the build variables 
+CPP_SRCS += \
+../Core/Src/lib_model.cpp \
+../Core/Src/main.cpp \
+../Core/Src/temperature_pred_mlp.cpp 
+
+C_SRCS += \
+../Core/Src/hts221.c \
+../Core/Src/hts221_reg.c \
+../Core/Src/lib_hts221.c \
+../Core/Src/lib_serial.c \
+../Core/Src/stm32f7xx_hal_msp.c \
+../Core/Src/stm32f7xx_it.c \
+../Core/Src/syscalls.c \
+../Core/Src/sysmem.c \
+../Core/Src/system_stm32f7xx.c 
+
+C_DEPS += \
+./Core/Src/hts221.d \
+./Core/Src/hts221_reg.d \
+./Core/Src/lib_hts221.d \
+./Core/Src/lib_serial.d \
+./Core/Src/stm32f7xx_hal_msp.d \
+./Core/Src/stm32f7xx_it.d \
+./Core/Src/syscalls.d \
+./Core/Src/sysmem.d \
+./Core/Src/system_stm32f7xx.d 
+
+OBJS += \
+./Core/Src/hts221.o \
+./Core/Src/hts221_reg.o \
+./Core/Src/lib_hts221.o \
+./Core/Src/lib_model.o \
+./Core/Src/lib_serial.o \
+./Core/Src/main.o \
+./Core/Src/stm32f7xx_hal_msp.o \
+./Core/Src/stm32f7xx_it.o \
+./Core/Src/syscalls.o \
+./Core/Src/sysmem.o \
+./Core/Src/system_stm32f7xx.o \
+./Core/Src/temperature_pred_mlp.o 
+
+CPP_DEPS += \
+./Core/Src/lib_model.d \
+./Core/Src/main.d \
+./Core/Src/temperature_pred_mlp.d 
+
+
+# Each subdirectory must supply rules for building sources it contributes
+Core/Src/%.o Core/Src/%.su Core/Src/%.cyclo: ../Core/Src/%.c Core/Src/subdir.mk
+	arm-none-eabi-gcc "$<" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F746xx -DARM_MATH_CM7 -c -I../Core/Inc -I../Drivers/STM32F7xx_HAL_Driver/Inc -I../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F7xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/Include" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/Include/dsp" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/PrivateInclude" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/flatbuffers/include" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/gemmlowp" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/kissfft" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/ruy" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
+Core/Src/%.o Core/Src/%.su Core/Src/%.cyclo: ../Core/Src/%.cpp Core/Src/subdir.mk
+	arm-none-eabi-g++ "$<" -mcpu=cortex-m7 -std=gnu++14 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F746xx -DTF_LITE_STATIC_MEMORY -DARM_MATH_CM7 -c -I../Core/Inc -I../Drivers/STM32F7xx_HAL_Driver/Inc -I../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F7xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/Include" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/PrivateInclude" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/flatbuffers/include" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/kissfft" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/ruy" -I"C:/Users/fusuy/Desktop/Embedded ML Projects/Chapter12/Application1-HAR/F746NG_CH12_EOC1_HumanActivityRecognition/third_party/gemmlowp" -O0 -ffunction-sections -fdata-sections -fno-exceptions -fno-rtti -fno-use-cxa-atexit -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
+
+clean: clean-Core-2f-Src
+
+clean-Core-2f-Src:
+	-$(RM) ./Core/Src/hts221.cyclo ./Core/Src/hts221.d ./Core/Src/hts221.o ./Core/Src/hts221.su ./Core/Src/hts221_reg.cyclo ./Core/Src/hts221_reg.d ./Core/Src/hts221_reg.o ./Core/Src/hts221_reg.su ./Core/Src/lib_hts221.cyclo ./Core/Src/lib_hts221.d ./Core/Src/lib_hts221.o ./Core/Src/lib_hts221.su ./Core/Src/lib_model.cyclo ./Core/Src/lib_model.d ./Core/Src/lib_model.o ./Core/Src/lib_model.su ./Core/Src/lib_serial.cyclo ./Core/Src/lib_serial.d ./Core/Src/lib_serial.o ./Core/Src/lib_serial.su ./Core/Src/main.cyclo ./Core/Src/main.d ./Core/Src/main.o ./Core/Src/main.su ./Core/Src/stm32f7xx_hal_msp.cyclo ./Core/Src/stm32f7xx_hal_msp.d ./Core/Src/stm32f7xx_hal_msp.o ./Core/Src/stm32f7xx_hal_msp.su ./Core/Src/stm32f7xx_it.cyclo ./Core/Src/stm32f7xx_it.d ./Core/Src/stm32f7xx_it.o ./Core/Src/stm32f7xx_it.su ./Core/Src/syscalls.cyclo ./Core/Src/syscalls.d ./Core/Src/syscalls.o ./Core/Src/syscalls.su ./Core/Src/sysmem.cyclo ./Core/Src/sysmem.d ./Core/Src/sysmem.o ./Core/Src/sysmem.su ./Core/Src/system_stm32f7xx.cyclo ./Core/Src/system_stm32f7xx.d ./Core/Src/system_stm32f7xx.o ./Core/Src/system_stm32f7xx.su ./Core/Src/temperature_pred_mlp.cyclo ./Core/Src/temperature_pred_mlp.d ./Core/Src/temperature_pred_mlp.o ./Core/Src/temperature_pred_mlp.su
+
+.PHONY: clean-Core-2f-Src
+

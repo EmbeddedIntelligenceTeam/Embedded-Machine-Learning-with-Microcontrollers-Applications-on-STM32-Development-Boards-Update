@@ -1,0 +1,26 @@
+Audio: 2048 samples, max=1.000000
+
+=== TEST 1: Separate tmp vs Shared tmp ===
+W1 max diff (sep vs shared tmp): 0.00e+00
+W2 max diff (sep vs shared tmp): 0.00e+00
+
+=== TEST 2: Does arm_mfcc_f32 modify input? ===
+Input modified: False
+
+=== TEST 3: Call order effect ===
+W1 (1st call vs 2nd call) max diff: 0.00e+00
+W2 (2nd call vs 1st call) max diff: 0.00e+00
+
+=== TEST 4: numpy VIEW vs COPY (KEY TEST) ===
+After 1st MFCC call, was sample_view[0:1024] modified? False
+After 1st MFCC call, was sample_view[1024:2048] modified? False
+W1 max diff (copy vs view): 0.00e+00
+W2 max diff (copy vs view): 0.00e+00
+
+=== FEATURE COMPARISON (copy) ===
+Feature[0]  (W1 DCT[0]): 28.725235
+Feature[13] (W2 DCT[0]): 23.911346
+
+=== FEATURE COMPARISON (view) ===
+Feature[0]  (W1 DCT[0]): 28.725235
+Feature[13] (W2 DCT[0]): 23.911346

@@ -1,0 +1,3 @@
+../Core/Src/knn_cls_inference.c:22:5:knn_cls_predict	4
+../Core/Src/knn_cls_inference.c:42:14:euclid_distance	2
+../Core/Src/knn_cls_inference.c:53:12:compare	3

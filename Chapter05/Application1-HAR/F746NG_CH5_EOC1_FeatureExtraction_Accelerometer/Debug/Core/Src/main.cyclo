@@ -1,0 +1,8 @@
+../Core/Src/main.c:75:6:HAL_TIM_PeriodElapsedCallback	3
+../Core/Src/main.c:95:5:main	2
+../Core/Src/main.c:153:6:SystemClock_Config	3
+../Core/Src/main.c:198:13:MX_I2C1_Init	4
+../Core/Src/main.c:244:13:MX_TIM2_Init	4
+../Core/Src/main.c:289:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:324:13:MX_GPIO_Init	1
+../Core/Src/main.c:817:6:Error_Handler	1

@@ -1,0 +1,7 @@
+../Core/Src/svm_cls_inference.c:16:5:svm_cls_predict	1
+../Core/Src/svm_cls_inference.c:41:5:svm_cls_score	4
+../Core/Src/svm_cls_inference.c:68:13:linear_kernel_func	3
+../Core/Src/svm_cls_inference.c:82:13:poly_kernel_func	3
+../Core/Src/svm_cls_inference.c:97:13:rbf_kernel_func	3
+../Core/Src/svm_cls_inference.c:111:13:calculate_ovo_scores	5
+../Core/Src/svm_cls_inference.c:129:13:calculate_ovr_scores	6
